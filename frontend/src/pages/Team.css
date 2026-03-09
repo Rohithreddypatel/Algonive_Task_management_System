@@ -1,0 +1,130 @@
+.team-page { padding: 32px; max-width: 900px; }
+.team-page h1 { font-size: 28px; font-weight: 800; margin-bottom: 6px; }
+.team-subtitle { font-size: 14px; color: var(--text-muted); margin-bottom: 28px; }
+
+.team-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.team-actions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 600px;
+}
+
+.team-action-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+.team-action-card:hover {
+  border-color: var(--accent);
+  background: var(--bg-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-accent);
+}
+
+.team-action-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+  color: var(--accent-light);
+}
+
+.team-action-card h3 { font-size: 17px; margin-bottom: 8px; }
+.team-action-card p { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+.team-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.invite-card h3 { margin-bottom: 12px; }
+.invite-code-display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+.invite-code-display span {
+  font-family: monospace;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--accent-light);
+}
+
+.members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.member-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  transition: background 0.15s;
+}
+.member-row:hover { background: var(--bg-hover); }
+
+.member-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), #8b5cf6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+
+.member-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.member-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.owner-tag {
+  font-size: 10px;
+  background: rgba(245,158,11,0.15);
+  color: #f59e0b;
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+.member-email { font-size: 12px; color: var(--text-muted); }
+
+.member-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+.member-joined { font-size: 11px; color: var(--text-muted); }
